@@ -1,0 +1,117 @@
+/datasets/DDD17/ddd17_seg/data/
+├── dir0
+│   ├── events.dat.t
+│   ├── events.dat.xyp
+│   ├── imgs
+│   │   ├── img_00000001.png
+│   │   ├── img_00000002.png
+│   │   └── img_00000003.png
+│   │   └── ... (11782 more images)
+│   ├── index
+│   │   ├── index_10ms.npy
+│   │   ├── index_250ms.npy
+│   │   └── index_50ms.npy
+│   └── segmentation_masks
+│       ├── segmentation_00000002.png
+│       ├── segmentation_00000003.png
+│       └── segmentation_00000005.png
+│       └── ... (5547 more images)
+├── dir1
+│   ├── events.dat.t
+│   ├── events.dat.xyp
+│   ├── imgs
+│   │   ├── img_00000001.png
+│   │   ├── img_00000002.png
+│   │   └── img_00000003.png
+│   │   └── ... (71677 more images)
+│   ├── index
+│   │   ├── index_10ms.npy
+│   │   ├── index_250ms.npy
+│   │   └── index_50ms.npy
+│   └── segmentation_masks
+│       ├── segmentation_00000173.png
+│       ├── segmentation_00000175.png
+│       └── segmentation_00000177.png
+│       └── ... (3887 more images)
+├── dir3
+│   ├── events.dat.t
+│   ├── events.dat.xyp
+│   ├── imgs
+│   │   ├── 0000000001.png
+│   │   ├── 0000000002.png
+│   │   └── 0000000003.png
+│   │   └── ... (20048 more images)
+│   ├── index
+│   │   ├── index_10ms.npy
+│   │   ├── index_250ms.npy
+│   │   └── index_50ms.npy
+│   └── segmentation_masks
+│       ├── segmentation_00001489.png
+│       ├── segmentation_00001490.png
+│       └── segmentation_00001492.png
+│       └── ... (1317 more images)
+├── dir4
+│   ├── events.dat.t
+│   ├── events.dat.xyp
+│   ├── imgs
+│   │   ├── 0000000001.png
+│   │   ├── 0000000002.png
+│   │   └── 0000000003.png
+│   │   └── ... (41068 more images)
+│   ├── index
+│   │   ├── index_10ms.npy
+│   │   ├── index_250ms.npy
+│   │   └── index_50ms.npy
+│   └── segmentation_masks
+│       ├── segmentation_00002664.png
+│       ├── segmentation_00002666.png
+│       └── segmentation_00002669.png
+│       └── ... (6942 more images)
+├── dir5
+│   ├── events.dat.t
+│   ├── events.dat.xyp
+│   ├── imgs
+│   │   ├── 0000000001.png
+│   │   ├── 0000000002.png
+│   │   └── 0000000003.png
+│   │   └── ... (18444 more images)
+│   ├── index
+│   │   ├── index_10ms.npy
+│   │   ├── index_250ms.npy
+│   │   └── index_50ms.npy
+│   └── segmentation_masks
+│       └── segmentation_00003925.png
+├── dir6
+│   ├── events.dat.t
+│   ├── events.dat.xyp
+│   ├── imgs
+│   │   ├── 0000000001.png
+│   │   ├── 0000000002.png
+│   │   └── 0000000003.png
+│   │   └── ... (28408 more images)
+│   ├── index
+│   │   ├── index_10ms.npy
+│   │   ├── index_250ms.npy
+│   │   └── index_50ms.npy
+│   └── segmentation_masks
+│       ├── segmentation_00002952.png
+│       ├── segmentation_00002954.png
+│       └── segmentation_00002956.png
+│       └── ... (1137 more images)
+└── dir7
+    ├── events.dat.t
+    ├── events.dat.xyp
+    ├── imgs
+    │   ├── 0000000001.png
+    │   ├── 0000000002.png
+    │   └── 0000000003.png
+    │   └── ... (58647 more images)
+    ├── index
+    │   ├── index_10ms.npy
+    │   ├── index_250ms.npy
+    │   └── index_50ms.npy
+    └── segmentation_masks
+        ├── segmentation_00000597.png
+        ├── segmentation_00000598.png
+        └── segmentation_00000600.png
+        └── ... (992 more images)

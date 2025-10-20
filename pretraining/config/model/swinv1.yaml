@@ -1,0 +1,26 @@
+name: mae
+patch_size: [32, 32]
+input_channels: 20
+output_channels: 1
+encoder_masking_ratio: 0.50
+encoder_masking_type: parameter
+backbone:
+  name: SwinV1
+  timm_name: 'swin_tiny_patch4_window7_224.ms_in1k'
+  divisible: 32
+  image_size: ???
+  input_channels: 20
+  stage_dims: [96, 192, 384, 768]
+  strides: [4, 8, 16, 32]
+  partition_split_32: 1
+  lstm:
+    use: True
+    dws_conv: False
+    dws_conv_only_hidden: True
+    dws_conv_kernel_size: 3
+    drop_cell_update: 0
+decoder:
+  name: SwinV1Decoder
+  size: small
+  decoder_dim: 512
+  depth: 1

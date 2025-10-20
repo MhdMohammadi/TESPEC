@@ -1,0 +1,19 @@
+defaults:
+  - base
+
+name: gen1
+path: ???
+ev_repr_name: 'stacked_histogram_dt=50_nbins=10'
+sequence_length: 10
+resolution_hw: [240, 304]
+downsample_by_factor_2: False
+only_load_end_labels: False
+normalization: null # {null, 'normalization', 'binary'}
+dynamic_image:
+  mode: 'long_accumulated' #{'separated, 'short_accumulated', 'long_accumulated'}
+  time_step: 0.005 # Time window for each frame
+  cutoff_frequency: 5
+  events_per_frame: 1500 # Relax the image, set to -1 to skip
+  low_percentile: 0.01
+  high_percentile: 0.99
+  max_abs_value: 10

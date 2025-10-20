@@ -1,0 +1,552 @@
+/datasets/DSEC/
+├── test
+│   ├── interlaken_00_a
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── interlaken_00_b
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── interlaken_01_a
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── labels.py
+│   ├── test_events.zip
+│   ├── thun_01_a
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── thun_01_b
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── zurich_city_12_a
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── zurich_city_13_a
+│   │   ├── 11classes
+│   │   │   ├── 000000.png
+│   │   │   ├── 000001.png
+│   │   │   └── 000002.png
+│   │   │   └── ... (376 more images)
+│   │   ├── 19classes
+│   │   │   ├── 000000.png
+│   │   │   ├── 000001.png
+│   │   │   └── 000002.png
+│   │   │   └── ... (376 more images)
+│   │   ├── events
+│   │   │   ├── left
+│   │   │   │   ├── events.h5
+│   │   │   │   └── rectify_map.h5
+│   │   │   └── right
+│   │   │       ├── events.h5
+│   │   │       └── rectify_map.h5
+│   │   └── zurich_city_13_a_semantic_timestamps.txt
+│   ├── zurich_city_13_b
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── zurich_city_14_a
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── zurich_city_14_b
+│   │   └── events
+│   │       ├── left
+│   │       │   ├── events.h5
+│   │       │   └── rectify_map.h5
+│   │       └── right
+│   │           ├── events.h5
+│   │           └── rectify_map.h5
+│   ├── zurich_city_14_c
+│   │   ├── 11classes
+│   │   │   ├── 000000.png
+│   │   │   ├── 000001.png
+│   │   │   └── 000002.png
+│   │   │   └── ... (1188 more images)
+│   │   ├── 19classes
+│   │   │   ├── 000000.png
+│   │   │   ├── 000001.png
+│   │   │   └── 000002.png
+│   │   │   └── ... (1188 more images)
+│   │   ├── events
+│   │   │   ├── left
+│   │   │   │   ├── events.h5
+│   │   │   │   └── rectify_map.h5
+│   │   │   └── right
+│   │   │       ├── events.h5
+│   │   │       └── rectify_map.h5
+│   │   └── zurich_city_14_c_semantic_timestamps.txt
+│   └── zurich_city_15_a
+│       ├── 11classes
+│       │   ├── 000000.png
+│       │   ├── 000001.png
+│       │   └── 000002.png
+│       │   └── ... (1236 more images)
+│       ├── 19classes
+│       │   ├── 000000.png
+│       │   ├── 000001.png
+│       │   └── 000002.png
+│       │   └── ... (1236 more images)
+│       ├── events
+│       │   ├── left
+│       │   │   ├── events.h5
+│       │   │   └── rectify_map.h5
+│       │   └── right
+│       │       ├── events.h5
+│       │       └── rectify_map.h5
+│       └── zurich_city_15_a_semantic_timestamps.txt
+└── train
+    ├── interlaken_00_c
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── interlaken_00_d
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── interlaken_00_e
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── interlaken_00_f
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── interlaken_00_g
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── labels.py
+    ├── thun_00_a
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── train_events.zip
+    ├── zurich_city_00_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (936 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (936 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_00_a_semantic_timestamps.txt
+    ├── zurich_city_00_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_01_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (678 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (678 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_01_a_semantic_timestamps.txt
+    ├── zurich_city_01_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_01_c
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_01_d
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_01_e
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_01_f
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_02_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (232 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (232 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_02_a_semantic_timestamps.txt
+    ├── zurich_city_02_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_02_c
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_02_d
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_02_e
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_03_a
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_04_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (698 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (698 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_04_a_semantic_timestamps.txt
+    ├── zurich_city_04_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_04_c
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_04_d
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_04_e
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_04_f
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_05_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (1750 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (1750 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_05_a_semantic_timestamps.txt
+    ├── zurich_city_05_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_06_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (1520 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (1520 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_06_a_semantic_timestamps.txt
+    ├── zurich_city_07_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (1460 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (1460 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_07_a_semantic_timestamps.txt
+    ├── zurich_city_08_a
+    │   ├── 11classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (784 more images)
+    │   ├── 19classes
+    │   │   ├── 000000.png
+    │   │   ├── 000001.png
+    │   │   └── 000002.png
+    │   │   └── ... (784 more images)
+    │   ├── events
+    │   │   ├── left
+    │   │   │   ├── events.h5
+    │   │   │   └── rectify_map.h5
+    │   │   └── right
+    │   │       ├── events.h5
+    │   │       └── rectify_map.h5
+    │   └── zurich_city_08_a_semantic_timestamps.txt
+    ├── zurich_city_09_a
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_09_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_09_c
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_09_d
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_09_e
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_10_a
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_10_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_11_a
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    ├── zurich_city_11_b
+    │   └── events
+    │       ├── left
+    │       │   ├── events.h5
+    │       │   └── rectify_map.h5
+    │       └── right
+    │           ├── events.h5
+    │           └── rectify_map.h5
+    └── zurich_city_11_c
+        └── events
+            ├── left
+            │   ├── events.h5
+            │   └── rectify_map.h5
+            └── right
+                ├── events.h5
+                └── rectify_map.h5

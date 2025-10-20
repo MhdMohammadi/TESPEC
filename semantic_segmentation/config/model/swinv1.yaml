@@ -1,0 +1,21 @@
+name: UperNet
+backbone:
+  name: SwinV1
+  timm_name: 'swin_tiny_patch4_window7_224.ms_in1k'
+  divisible: 32
+  image_size: ???
+  input_channels: 20
+  feature_channels: [96, 192, 384, 768]
+  lstm:
+    use: False
+    dws_conv: False
+    dws_conv_only_hidden: True
+    dws_conv_kernel_size: 3
+    drop_cell_update: 0
+psp:
+  bin_sizes: [1, 2, 4, 6]
+fpn:
+  fpn_out: 96
+head:
+  out_shape: 128
+num_classes: ???

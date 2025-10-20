@@ -1,0 +1,28 @@
+name: 'DSEC'
+dataset_path: ???
+shape: [480, 640] # original shape
+label_shape: [440, 640] # shape of label
+final_shape: ??? # model's input
+semseg_num_classes: 11
+ignore_index: 255 # TODO: DUPLICATED
+representation:
+  event_representation: 'histogram' 
+  fixed_duration: True
+  normalize_event: False
+  seq_length: ???
+  count_cutoff: 10
+  frames_per_tensor: 10
+  events_per_tensor: 100000
+  delta_t_per_tensor: ???
+augmentation:
+  h_flip: 0.5
+  v_flip: 0.0
+  zoom: 
+    prob: 0.8
+    zoom_in:
+      weight: 0.8
+      min: 1.0
+      max: 1.5
+    zoom_out:
+      min: 1.0
+      max: 1.2

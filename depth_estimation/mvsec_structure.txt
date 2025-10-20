@@ -1,0 +1,47 @@
+/datasets/mvsec/hdf5/
+├── indoor_flying
+│   ├── camchain-imucam-indoor_flying.yaml
+│   ├── indoor_flying1_data.hdf5
+│   ├── indoor_flying1_gt.hdf5
+│   ├── indoor_flying2_data.hdf5
+│   ├── indoor_flying2_gt.hdf5
+│   ├── indoor_flying3_data.hdf5
+│   ├── indoor_flying3_gt.hdf5
+│   ├── indoor_flying4_data.hdf5
+│   ├── indoor_flying4_gt.hdf5
+│   ├── indoor_flying_calib.zip
+│   ├── indoor_flying_left_x_map.txt
+│   ├── indoor_flying_left_y_map.txt
+│   ├── indoor_flying_right_x_map.txt
+│   └── indoor_flying_right_y_map.txt
+├── motorcycle
+├── outdoor_day
+│   ├── camchain-imucam-outdoor_day.yaml
+│   ├── outdoor_day1_data.hdf5
+│   ├── outdoor_day1_gt.hdf5
+│   ├── outdoor_day1_image_mean_std.npy
+│   ├── outdoor_day1_meta.npy
+│   ├── outdoor_day2_data.hdf5
+│   ├── outdoor_day2_gt.hdf5
+│   ├── outdoor_day2_image_mean_std.npy
+│   ├── outdoor_day2_meta.npy
+│   ├── outdoor_day_calib.zip
+│   ├── outdoor_day_left_x_map.txt
+│   ├── outdoor_day_left_y_map.txt
+│   ├── outdoor_day_right_x_map.txt
+│   └── outdoor_day_right_y_map.txt
+└── outdoor_night
+    ├── camchain-imucam-outdoor_night.yaml
+    ├── outdoor_night1_data.hdf5
+    ├── outdoor_night1_gt.hdf5
+    ├── outdoor_night1_image_mean_std.npy
+    ├── outdoor_night1_meta.npy
+    ├── outdoor_night2_data.hdf5
+    ├── outdoor_night2_gt.hdf5
+    ├── outdoor_night3_data.hdf5
+    ├── outdoor_night3_gt.hdf5
+    ├── outdoor_night_calib.zip
+    ├── outdoor_night_left_x_map.txt
+    ├── outdoor_night_left_y_map.txt
+    ├── outdoor_night_right_x_map.txt
+    └── outdoor_night_right_y_map.txt

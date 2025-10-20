@@ -1,0 +1,23 @@
+# @package _global_
+loss:
+  num_classes: 11 # 6 for DDD17, 11 for DSEC 
+  weight: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+metric:
+  num_classes: 11 # 6 for DDD17, 11 for DSEC # TODO: Dupilicated
+  class_names: ['background', 'building','fence','person','pole','road', 'sidewalk','vegetation','car','wall','traffic sign']
+model:
+  num_classes: 11 # 6 for DDD17, 11 for DSEC 
+hardware:
+  num_workers:
+    train: 8
+    val: 8
+    test: 8
+  gpus: [0]
+batch_size:
+  train: 16
+  val: 16
+  test: 16
+dataset:
+  representation:
+    seq_length: 1
+    delta_t_per_tensor: 100

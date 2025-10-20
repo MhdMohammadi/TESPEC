@@ -1,0 +1,24 @@
+# @package _global_
+training:
+  learning_rate: 0.000346
+validation:
+  val_check_interval: 7500
+  check_val_every_n_epoch: null
+batch_size: 
+  train: 12
+  eval: 12
+hardware:
+  num_workers:
+    train: 8
+    eval: 8
+  gpus: [0, 1]
+dataset:
+  sequence_length: 5
+  train:
+    sampling: 'mixed'
+  eval:
+    sampling: 'stream'
+model:
+  backbone:
+    lstm:
+      use: True

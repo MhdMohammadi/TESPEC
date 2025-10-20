@@ -1,0 +1,1 @@
+You may place the downloaded checkpoints here.
